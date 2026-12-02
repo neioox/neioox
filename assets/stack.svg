@@ -1,0 +1,395 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-label="Tech stack: JavaScript, TypeScript, Python, Java, C#, C++, Go, Rust, GraphQL, Azure, Claude, React, Docker, Linux, GitHub">
+<defs>
+	<symbol id="i-javascript" viewBox="0 0 256 256" fill="#f7df1e"><path d="M208,88H152V32Z" opacity="0.2"></path><path d="M213.66,82.34l-56-56A8,8,0,0,0,152,24H56A16,16,0,0,0,40,40v72a8,8,0,0,0,16,0V40h88V88a8,8,0,0,0,8,8h48V216H176a8,8,0,0,0,0,16h24a16,16,0,0,0,16-16V88A8,8,0,0,0,213.66,82.34ZM160,51.31,188.69,80H160Zm-12.19,145a20.82,20.82,0,0,1-9.19,15.23C133.43,215,127,216,121.13,216A61.14,61.14,0,0,1,106,214a8,8,0,1,1,4.3-15.41c4.38,1.2,15,2.7,19.55-.36.88-.59,1.83-1.52,2.14-3.93.35-2.67-.71-4.1-12.78-7.59-9.35-2.7-25-7.23-23-23.11a20.56,20.56,0,0,1,9-14.95c11.84-8,30.71-3.31,32.83-2.76a8,8,0,0,1-4.07,15.48c-4.49-1.17-15.23-2.56-19.83.56a4.54,4.54,0,0,0-2,3.67c-.12.9-.14,1.09,1.11,1.9,2.31,1.49,6.45,2.68,10.45,3.84C133.49,174.17,150.05,179,147.81,196.31ZM80,152v38a26,26,0,0,1-52,0,8,8,0,0,1,16,0,10,10,0,0,0,20,0V152a8,8,0,0,1,16,0Z"></path></symbol>
+	<symbol id="i-typescript" viewBox="0 0 256 256" fill="#3178c6"><path d="M208,88H152V32Z" opacity="0.2"></path><path d="M213.66,82.34l-56-56A8,8,0,0,0,152,24H56A16,16,0,0,0,40,40v72a8,8,0,0,0,16,0V40h88V88a8,8,0,0,0,8,8h48V216H176a8,8,0,0,0,0,16h24a16,16,0,0,0,16-16V88A8,8,0,0,0,213.66,82.34ZM160,51.31,188.69,80H160Zm-12.19,145a20.82,20.82,0,0,1-9.19,15.23C133.43,215,127,216,121.13,216A61.14,61.14,0,0,1,106,214a8,8,0,1,1,4.3-15.41c4.38,1.2,15,2.7,19.55-.36.88-.59,1.83-1.52,2.14-3.93.35-2.67-.71-4.1-12.78-7.59-9.35-2.7-25-7.23-23-23.11a20.56,20.56,0,0,1,9-14.95c11.84-8,30.71-3.31,32.83-2.76a8,8,0,0,1-4.07,15.48c-4.49-1.17-15.23-2.56-19.83.56a4.54,4.54,0,0,0-2,3.67c-.12.9-.14,1.09,1.11,1.9,2.31,1.49,6.45,2.68,10.45,3.84C133.49,174.17,150.05,179,147.81,196.31ZM88,152a8,8,0,0,1-8,8H68v48a8,8,0,0,1-16,0V160H40a8,8,0,0,1,0-16H80A8,8,0,0,1,88,152Z"></path></symbol>
+	<symbol id="i-python" viewBox="0 0 256 256" fill="#4b8bbe"><path d="M208,88H152V32Z" opacity="0.2"></path><path d="M213.66,82.34l-56-56A8,8,0,0,0,152,24H56A16,16,0,0,0,40,40v72a8,8,0,0,0,16,0V40h88V88a8,8,0,0,0,8,8h48V216H168a8,8,0,0,0,0,16h32a16,16,0,0,0,16-16V88A8,8,0,0,0,213.66,82.34ZM160,51.31,188.69,80H160ZM64,144H48a8,8,0,0,0-8,8v56a8,8,0,0,0,16,0v-8h8a28,28,0,0,0,0-56Zm0,40H56V160h8a12,12,0,0,1,0,24Zm90.78-27.76-18.78,30V208a8,8,0,0,1-16,0V186.29l-18.78-30a8,8,0,1,1,13.56-8.48L128,168.91l13.22-21.15a8,8,0,1,1,13.56,8.48Z"></path></symbol>
+	<symbol id="i-java" viewBox="0 0 256 256" fill="#f89820"><path d="M208,88v48a88,88,0,0,1-51.3,80H83.3A88,88,0,0,1,32,136V88Z" opacity="0.2"></path><path d="M80,56V24a8,8,0,0,1,16,0V56a8,8,0,0,1-16,0Zm40,8a8,8,0,0,0,8-8V24a8,8,0,0,0-16,0V56A8,8,0,0,0,120,64Zm32,0a8,8,0,0,0,8-8V24a8,8,0,0,0-16,0V56A8,8,0,0,0,152,64Zm96,56v8a40,40,0,0,1-37.51,39.91,96.59,96.59,0,0,1-27,40.09H208a8,8,0,0,1,0,16H32a8,8,0,0,1,0-16H56.54A96.3,96.3,0,0,1,24,136V88a8,8,0,0,1,8-8H208A40,40,0,0,1,248,120ZM200,96H40v40a80.27,80.27,0,0,0,45.12,72h69.76A80.27,80.27,0,0,0,200,136Zm32,24a24,24,0,0,0-16-22.62V136a95.78,95.78,0,0,1-1.2,15A24,24,0,0,0,232,128Z"></path></symbol>
+	<symbol id="i-csharp" viewBox="0 0 256 256" fill="#a179dc"><path d="M208,88H152V32Z" opacity="0.2"></path><path d="M48,180c0,11,7.18,20,16,20a14.18,14.18,0,0,0,10.22-4.66A8,8,0,0,1,85.78,206.4,30.06,30.06,0,0,1,64,216c-17.65,0-32-16.15-32-36s14.35-36,32-36a30.06,30.06,0,0,1,21.78,9.6,8,8,0,0,1-11.56,11.06A14.18,14.18,0,0,0,64,160C55.18,160,48,169,48,180ZM216,88V224a8,8,0,0,1-16,0V96H152a8,8,0,0,1-8-8V40H56v72a8,8,0,0,1-16,0V40A16,16,0,0,1,56,24h96a8,8,0,0,1,5.66,2.34l56,56A8,8,0,0,1,216,88Zm-56-8h28.69L160,51.31Zm8,88v16h8a8,8,0,0,1,0,16h-8v8a8,8,0,0,1-16,0v-8H136v8a8,8,0,0,1-16,0v-8h-8a8,8,0,0,1,0-16h8V168h-8a8,8,0,0,1,0-16h8v-8a8,8,0,0,1,16,0v8h16v-8a8,8,0,0,1,16,0v8h8a8,8,0,0,1,0,16Zm-16,0H136v16h16Z"></path></symbol>
+	<symbol id="i-cpp" viewBox="0 0 256 256" fill="#659ad2"><path d="M208,88H152V32Z" opacity="0.2"></path><path d="M48,180c0,11,7.18,20,16,20a14.18,14.18,0,0,0,10.22-4.66A8,8,0,0,1,85.78,206.4,30.06,30.06,0,0,1,64,216c-17.65,0-32-16.15-32-36s14.35-36,32-36a30.06,30.06,0,0,1,21.78,9.6,8,8,0,0,1-11.56,11.06A14.18,14.18,0,0,0,64,160C55.18,160,48,169,48,180Zm-8-68V40A16,16,0,0,1,56,24h96a8,8,0,0,1,5.66,2.34l56,56A8,8,0,0,1,216,88v24a8,8,0,0,1-16,0V96H152a8,8,0,0,1-8-8V40H56v72a8,8,0,0,1-16,0ZM160,80h28.69L160,51.31Zm-12,92H136V160a8,8,0,0,0-16,0v12H108a8,8,0,0,0,0,16h12v12a8,8,0,0,0,16,0V188h12a8,8,0,0,0,0-16Zm68,0H204V160a8,8,0,0,0-16,0v12H176a8,8,0,0,0,0,16h12v12a8,8,0,0,0,16,0V188h12a8,8,0,0,0,0-16Z"></path></symbol>
+	<symbol id="i-go" viewBox="0 0 256 256" fill="#00add8"><path d="M240,128l-72,64H88L16,128,88,64h80Z" opacity="0.2"></path><path d="M93.31,70,28,128l65.27,58a8,8,0,1,1-10.62,12l-72-64a8,8,0,0,1,0-12l72-64A8,8,0,1,1,93.31,70Zm152,52-72-64a8,8,0,0,0-10.62,12L228,128l-65.27,58a8,8,0,1,0,10.62,12l72-64a8,8,0,0,0,0-12Z"></path></symbol>
+	<symbol id="i-rust" viewBox="0 0 256 256" fill="#f0f0f0"><path d="M208,88H152V32Z" opacity="0.2"></path><path d="M213.66,82.34l-56-56A8,8,0,0,0,152,24H56A16,16,0,0,0,40,40v72a8,8,0,0,0,16,0V40h88V88a8,8,0,0,0,8,8h48V216H184a8,8,0,0,0,0,16h16a16,16,0,0,0,16-16V88A8,8,0,0,0,213.66,82.34ZM160,51.31,188.69,80H160ZM64,144H48a8,8,0,0,0-8,8v56a8,8,0,0,0,16,0v-8h8a28.48,28.48,0,0,0,5.73-.59L77.09,212A8,8,0,0,0,90.91,204L83.8,191.78A28,28,0,0,0,64,144Zm-8,40V160h8a12,12,0,0,1,0,24Zm99.81,12.31a20.82,20.82,0,0,1-9.19,15.23C141.43,215,135,216,129.13,216A61.14,61.14,0,0,1,114,214a8,8,0,1,1,4.3-15.41c4.38,1.2,14.95,2.7,19.55-.36.88-.59,1.83-1.52,2.14-3.93.35-2.67-.71-4.1-12.78-7.59-9.35-2.7-25-7.23-23-23.11a20.56,20.56,0,0,1,9-14.95c11.84-8,30.71-3.31,32.83-2.76a8,8,0,0,1-4.07,15.48c-4.49-1.17-15.23-2.56-19.83.56a4.54,4.54,0,0,0-2,3.67c-.12.9-.14,1.09,1.11,1.9,2.31,1.49,6.45,2.68,10.45,3.84C141.49,174.17,158.05,179,155.81,196.31Z"></path></symbol>
+	<symbol id="i-graphql" viewBox="0 0 256 256" fill="#e10098"><path d="M152,128a24,24,0,1,1-24-24A24,24,0,0,1,152,128Z" opacity="0.2"></path><path d="M200,152a31.84,31.84,0,0,0-19.53,6.68l-23.11-18A31.65,31.65,0,0,0,160,128c0-.74,0-1.48-.08-2.21l13.23-4.41A32,32,0,1,0,168,104c0,.74,0,1.48.08,2.21l-13.23,4.41A32,32,0,0,0,128,96a32.59,32.59,0,0,0-5.27.44L115.89,81A32,32,0,1,0,96,88a32.59,32.59,0,0,0,5.27-.44l6.84,15.4a31.92,31.92,0,0,0-8.57,39.64L73.83,165.44a32.06,32.06,0,1,0,10.63,12l25.71-22.84a31.91,31.91,0,0,0,37.36-1.24l23.11,18A31.65,31.65,0,0,0,168,184a32,32,0,1,0,32-32Zm0-64a16,16,0,1,1-16,16A16,16,0,0,1,200,88ZM80,56A16,16,0,1,1,96,72,16,16,0,0,1,80,56ZM56,208a16,16,0,1,1,16-16A16,16,0,0,1,56,208Zm56-80a16,16,0,1,1,16,16A16,16,0,0,1,112,128Zm88,72a16,16,0,1,1,16-16A16,16,0,0,1,200,200Z"></path></symbol>
+	<symbol id="i-azure" viewBox="0 0 256 256" fill="#3a96dd"><path d="M240,128a80,80,0,0,1-80,80H72A56,56,0,1,1,85.92,97.74l0,.1A80,80,0,0,1,240,128Z" opacity="0.2"></path><path d="M160,40A88.09,88.09,0,0,0,81.29,88.67,64,64,0,1,0,72,216h88a88,88,0,0,0,0-176Zm0,160H72a48,48,0,0,1,0-96c1.1,0,2.2,0,3.29.11A88,88,0,0,0,72,128a8,8,0,0,0,16,0,72,72,0,1,1,72,72Z"></path></symbol>
+	<symbol id="i-claude" viewBox="0 0 256 256" fill="#d97757"><path d="M200,128a72,72,0,1,1-72-72A72,72,0,0,1,200,128Z" opacity="0.2"></path><path d="M214.86,180.12a8,8,0,0,1-11,2.74L136,142.13V216a8,8,0,0,1-16,0V142.13L52.12,182.86a8,8,0,1,1-8.23-13.72L112.45,128,43.89,86.86a8,8,0,1,1,8.23-13.72L120,113.87V40a8,8,0,0,1,16,0v73.87l67.88-40.73a8,8,0,1,1,8.23,13.72L143.55,128l68.56,41.14A8,8,0,0,1,214.86,180.12Z"></path></symbol>
+	<symbol id="i-react" viewBox="0 0 256 256" fill="#61dafb"><path d="M210.26,210.26c-17.23,17.23-68-5.63-113.46-51.06S28.51,63,45.74,45.74s68,5.63,113.46,51.06S227.49,193,210.26,210.26Z" opacity="0.2"></path><path d="M196.12,128c24.65-34.61,37.22-70.38,19.74-87.86S162.61,35.23,128,59.88C93.39,35.23,57.62,22.66,40.14,40.14S35.23,93.39,59.88,128c-24.65,34.61-37.22,70.38-19.74,87.86h0c5.63,5.63,13.15,8.14,21.91,8.14,18.48,0,42.48-11.17,66-27.88C151.47,212.83,175.47,224,194,224c8.76,0,16.29-2.52,21.91-8.14h0C233.34,198.38,220.77,162.61,196.12,128Zm8.43-76.55c7.64,7.64,2.48,32.4-18.52,63.28a300.33,300.33,0,0,0-21.19-23.57A300.33,300.33,0,0,0,141.27,70C172.15,49,196.91,43.8,204.55,51.45ZM176.29,128a289.14,289.14,0,0,1-22.76,25.53A289.14,289.14,0,0,1,128,176.29a289.14,289.14,0,0,1-25.53-22.76A289.14,289.14,0,0,1,79.71,128,298.62,298.62,0,0,1,128,79.71a289.14,289.14,0,0,1,25.53,22.76A289.14,289.14,0,0,1,176.29,128ZM51.45,51.45c2.2-2.21,5.83-3.35,10.62-3.35C73.89,48.1,92.76,55,114.72,70A304,304,0,0,0,91.16,91.16,300.33,300.33,0,0,0,70,114.73C49,83.85,43.81,59.09,51.45,51.45Zm0,153.1C43.81,196.91,49,172.15,70,141.27a300.33,300.33,0,0,0,21.19,23.57A304.18,304.18,0,0,0,114.73,186C83.85,207,59.09,212.2,51.45,204.55Zm153.1,0c-7.64,7.65-32.4,2.48-63.28-18.52a304.18,304.18,0,0,0,23.57-21.19A300.33,300.33,0,0,0,186,141.27C207,172.15,212.19,196.91,204.55,204.55ZM140,128a12,12,0,1,1-12-12A12,12,0,0,1,140,128Z"></path></symbol>
+	<symbol id="i-docker" viewBox="0 0 256 256" fill="#2496ed"><path d="M240,86V170a8,8,0,0,1-5.8,7.69L128,208V48L234.2,78.34A8,8,0,0,1,240,86Z" opacity="0.2"></path><path d="M236.4,70.65,130.2,40.31a8,8,0,0,0-3.33-.23L21.74,55.1A16.08,16.08,0,0,0,8,70.94V185.06A16.08,16.08,0,0,0,21.74,200.9l105.13,15A8.47,8.47,0,0,0,128,216a7.85,7.85,0,0,0,2.2-.31l106.2-30.34A16.07,16.07,0,0,0,248,170V86A16.07,16.07,0,0,0,236.4,70.65ZM96,120H80V62.94l40-5.72V198.78l-40-5.72V136H96a8,8,0,0,0,0-16ZM24,70.94l40-5.72V120H48a8,8,0,0,0,0,16H64v54.78l-40-5.72ZM136,197.39V58.61L232,86V170Z"></path></symbol>
+	<symbol id="i-linux" viewBox="0 0 256 256" fill="#fcc624"><path d="M224,208H168c-8-14.35-22.91-24-40-24s-32,9.65-40,24H32S64,168,64,88a64,64,0,0,1,128,0C192,168,224,208,224,208Z" opacity="0.2"></path><path d="M229,214.25A8,8,0,0,1,217.76,213C216.39,211.27,184,169.86,184,88A56,56,0,0,0,72,88c0,81.86-32.37,123.27-33.75,125a8,8,0,0,1-12.51-10c.15-.2,7.69-9.9,15.13-28.74C47.77,156.8,56,127.64,56,88a72,72,0,0,1,144,0c0,39.64,8.23,68.8,15.13,86.28,7.48,18.94,15.06,28.64,15.14,28.74A8,8,0,0,1,229,214.25ZM100,88a12,12,0,1,0,12,12A12,12,0,0,0,100,88Zm68,12a12,12,0,1,0-12,12A12,12,0,0,0,168,100ZM99.58,128.84a8,8,0,0,0-7.15,14.31l32,16a7.94,7.94,0,0,0,7.15,0l32-16a8,8,0,0,0-7.16-14.31L128,143.05ZM128,176a54.07,54.07,0,0,0-47,28.11,8,8,0,1,0,14,7.78,37.35,37.35,0,0,1,66,0,8,8,0,0,0,14-7.78A54.07,54.07,0,0,0,128,176Z"></path></symbol>
+	<symbol id="i-github" viewBox="0 0 256 256" fill="#f0f0f0"><path d="M208,104v8a48,48,0,0,1-48,48H136a32,32,0,0,1,32,32v40H104V192a32,32,0,0,1,32-32H112a48,48,0,0,1-48-48v-8a49.28,49.28,0,0,1,8.51-27.3A51.92,51.92,0,0,1,76,32a52,52,0,0,1,43.83,24h32.34A52,52,0,0,1,196,32a51.92,51.92,0,0,1,3.49,44.7A49.28,49.28,0,0,1,208,104Z" opacity="0.2"></path><path d="M208.3,75.68A59.74,59.74,0,0,0,202.93,28,8,8,0,0,0,196,24a59.75,59.75,0,0,0-48,24H124A59.75,59.75,0,0,0,76,24a8,8,0,0,0-6.93,4,59.78,59.78,0,0,0-5.38,47.68A58.14,58.14,0,0,0,56,104v8a56.06,56.06,0,0,0,48.44,55.47A39.8,39.8,0,0,0,96,192v8H72a24,24,0,0,1-24-24A40,40,0,0,0,8,136a8,8,0,0,0,0,16,24,24,0,0,1,24,24,40,40,0,0,0,40,40H96v16a8,8,0,0,0,16,0V192a24,24,0,0,1,48,0v40a8,8,0,0,0,16,0V192a39.8,39.8,0,0,0-8.44-24.53A56.06,56.06,0,0,0,216,112v-8A58,58,0,0,0,208.3,75.68ZM200,112a40,40,0,0,1-40,40H112a40,40,0,0,1-40-40v-8a41.74,41.74,0,0,1,6.9-22.48A8,8,0,0,0,80,73.83a43.81,43.81,0,0,1,.79-33.58,43.88,43.88,0,0,1,32.32,20.06A8,8,0,0,0,119.82,64h32.35a8,8,0,0,0,6.74-3.69,43.87,43.87,0,0,1,32.32-20.06A43.81,43.81,0,0,1,192,73.83a8.09,8.09,0,0,0,1,7.65A41.76,41.76,0,0,1,200,104Z"></path></symbol>
+	<linearGradient id="fade" x1="0" x2="1">
+		<stop offset="0" stop-color="#fff" stop-opacity="0"/>
+		<stop offset="0.07" stop-color="#fff"/>
+		<stop offset="0.93" stop-color="#fff"/>
+		<stop offset="1" stop-color="#fff" stop-opacity="0"/>
+	</linearGradient>
+	<mask id="edges" maskUnits="userSpaceOnUse" x="0" y="0" width="1200" height="150"><rect width="1200" height="150" fill="url(#fade)"/></mask>
+</defs>
+<style>
+	.chip { font-family: 'Space Grotesk', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; font-weight: 600; font-size: 15px; fill: #ececef; }
+	.left { animation: left 52s linear infinite; }
+	.right { animation: right 52s linear infinite; }
+	@keyframes left { from { transform: translateX(0) } to { transform: translateX(-1807px) } }
+	@keyframes right { from { transform: translateX(-1807px) } to { transform: translateX(0) } }
+	@media (prefers-reduced-motion: reduce) { .left, .right { animation: none } }
+</style>
+<g mask="url(#edges)"><g transform="translate(0 22)"><g class="left" style="--w:-1807px"><g transform="translate(0 0)">
+		<rect x=".5" y=".5" width="147" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-javascript" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">JavaScript</text>
+	</g><g transform="translate(160 0)">
+		<rect x=".5" y=".5" width="147" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-typescript" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">TypeScript</text>
+	</g><g transform="translate(320 0)">
+		<rect x=".5" y=".5" width="113" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-python" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">Python</text>
+	</g><g transform="translate(446 0)">
+		<rect x=".5" y=".5" width="95" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-java" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">Java</text>
+	</g><g transform="translate(554 0)">
+		<rect x=".5" y=".5" width="78" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-csharp" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">C#</text>
+	</g><g transform="translate(645 0)">
+		<rect x=".5" y=".5" width="87" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-cpp" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">C++</text>
+	</g><g transform="translate(745 0)">
+		<rect x=".5" y=".5" width="78" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-go" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">Go</text>
+	</g><g transform="translate(836 0)">
+		<rect x=".5" y=".5" width="95" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-rust" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">Rust</text>
+	</g><g transform="translate(944 0)">
+		<rect x=".5" y=".5" width="121" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-graphql" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">GraphQL</text>
+	</g><g transform="translate(1078 0)">
+		<rect x=".5" y=".5" width="104" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-azure" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">Azure</text>
+	</g><g transform="translate(1195 0)">
+		<rect x=".5" y=".5" width="113" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-claude" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">Claude</text>
+	</g><g transform="translate(1321 0)">
+		<rect x=".5" y=".5" width="104" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-react" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">React</text>
+	</g><g transform="translate(1438 0)">
+		<rect x=".5" y=".5" width="113" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-docker" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">Docker</text>
+	</g><g transform="translate(1564 0)">
+		<rect x=".5" y=".5" width="104" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-linux" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">Linux</text>
+	</g><g transform="translate(1681 0)">
+		<rect x=".5" y=".5" width="113" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-github" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">GitHub</text>
+	</g><g transform="translate(1807 0)"><g transform="translate(0 0)">
+		<rect x=".5" y=".5" width="147" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-javascript" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">JavaScript</text>
+	</g><g transform="translate(160 0)">
+		<rect x=".5" y=".5" width="147" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-typescript" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">TypeScript</text>
+	</g><g transform="translate(320 0)">
+		<rect x=".5" y=".5" width="113" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-python" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">Python</text>
+	</g><g transform="translate(446 0)">
+		<rect x=".5" y=".5" width="95" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-java" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">Java</text>
+	</g><g transform="translate(554 0)">
+		<rect x=".5" y=".5" width="78" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-csharp" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">C#</text>
+	</g><g transform="translate(645 0)">
+		<rect x=".5" y=".5" width="87" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-cpp" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">C++</text>
+	</g><g transform="translate(745 0)">
+		<rect x=".5" y=".5" width="78" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-go" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">Go</text>
+	</g><g transform="translate(836 0)">
+		<rect x=".5" y=".5" width="95" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-rust" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">Rust</text>
+	</g><g transform="translate(944 0)">
+		<rect x=".5" y=".5" width="121" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-graphql" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">GraphQL</text>
+	</g><g transform="translate(1078 0)">
+		<rect x=".5" y=".5" width="104" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-azure" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">Azure</text>
+	</g><g transform="translate(1195 0)">
+		<rect x=".5" y=".5" width="113" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-claude" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">Claude</text>
+	</g><g transform="translate(1321 0)">
+		<rect x=".5" y=".5" width="104" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-react" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">React</text>
+	</g><g transform="translate(1438 0)">
+		<rect x=".5" y=".5" width="113" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-docker" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">Docker</text>
+	</g><g transform="translate(1564 0)">
+		<rect x=".5" y=".5" width="104" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-linux" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">Linux</text>
+	</g><g transform="translate(1681 0)">
+		<rect x=".5" y=".5" width="113" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-github" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">GitHub</text>
+	</g></g><g transform="translate(3614 0)"><g transform="translate(0 0)">
+		<rect x=".5" y=".5" width="147" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-javascript" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">JavaScript</text>
+	</g><g transform="translate(160 0)">
+		<rect x=".5" y=".5" width="147" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-typescript" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">TypeScript</text>
+	</g><g transform="translate(320 0)">
+		<rect x=".5" y=".5" width="113" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-python" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">Python</text>
+	</g><g transform="translate(446 0)">
+		<rect x=".5" y=".5" width="95" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-java" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">Java</text>
+	</g><g transform="translate(554 0)">
+		<rect x=".5" y=".5" width="78" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-csharp" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">C#</text>
+	</g><g transform="translate(645 0)">
+		<rect x=".5" y=".5" width="87" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-cpp" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">C++</text>
+	</g><g transform="translate(745 0)">
+		<rect x=".5" y=".5" width="78" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-go" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">Go</text>
+	</g><g transform="translate(836 0)">
+		<rect x=".5" y=".5" width="95" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-rust" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">Rust</text>
+	</g><g transform="translate(944 0)">
+		<rect x=".5" y=".5" width="121" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-graphql" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">GraphQL</text>
+	</g><g transform="translate(1078 0)">
+		<rect x=".5" y=".5" width="104" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-azure" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">Azure</text>
+	</g><g transform="translate(1195 0)">
+		<rect x=".5" y=".5" width="113" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-claude" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">Claude</text>
+	</g><g transform="translate(1321 0)">
+		<rect x=".5" y=".5" width="104" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-react" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">React</text>
+	</g><g transform="translate(1438 0)">
+		<rect x=".5" y=".5" width="113" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-docker" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">Docker</text>
+	</g><g transform="translate(1564 0)">
+		<rect x=".5" y=".5" width="104" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-linux" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">Linux</text>
+	</g><g transform="translate(1681 0)">
+		<rect x=".5" y=".5" width="113" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-github" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">GitHub</text>
+	</g></g></g></g><g transform="translate(0 80)"><g class="right" style="--w:-1807px"><g transform="translate(0 0)">
+		<rect x=".5" y=".5" width="113" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-github" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">GitHub</text>
+	</g><g transform="translate(126 0)">
+		<rect x=".5" y=".5" width="104" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-linux" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">Linux</text>
+	</g><g transform="translate(243 0)">
+		<rect x=".5" y=".5" width="113" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-docker" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">Docker</text>
+	</g><g transform="translate(369 0)">
+		<rect x=".5" y=".5" width="104" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-react" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">React</text>
+	</g><g transform="translate(486 0)">
+		<rect x=".5" y=".5" width="113" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-claude" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">Claude</text>
+	</g><g transform="translate(612 0)">
+		<rect x=".5" y=".5" width="104" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-azure" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">Azure</text>
+	</g><g transform="translate(729 0)">
+		<rect x=".5" y=".5" width="121" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-graphql" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">GraphQL</text>
+	</g><g transform="translate(863 0)">
+		<rect x=".5" y=".5" width="95" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-rust" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">Rust</text>
+	</g><g transform="translate(971 0)">
+		<rect x=".5" y=".5" width="78" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-go" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">Go</text>
+	</g><g transform="translate(1062 0)">
+		<rect x=".5" y=".5" width="87" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-cpp" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">C++</text>
+	</g><g transform="translate(1162 0)">
+		<rect x=".5" y=".5" width="78" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-csharp" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">C#</text>
+	</g><g transform="translate(1253 0)">
+		<rect x=".5" y=".5" width="95" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-java" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">Java</text>
+	</g><g transform="translate(1361 0)">
+		<rect x=".5" y=".5" width="113" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-python" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">Python</text>
+	</g><g transform="translate(1487 0)">
+		<rect x=".5" y=".5" width="147" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-typescript" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">TypeScript</text>
+	</g><g transform="translate(1647 0)">
+		<rect x=".5" y=".5" width="147" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-javascript" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">JavaScript</text>
+	</g><g transform="translate(1807 0)"><g transform="translate(0 0)">
+		<rect x=".5" y=".5" width="113" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-github" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">GitHub</text>
+	</g><g transform="translate(126 0)">
+		<rect x=".5" y=".5" width="104" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-linux" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">Linux</text>
+	</g><g transform="translate(243 0)">
+		<rect x=".5" y=".5" width="113" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-docker" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">Docker</text>
+	</g><g transform="translate(369 0)">
+		<rect x=".5" y=".5" width="104" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-react" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">React</text>
+	</g><g transform="translate(486 0)">
+		<rect x=".5" y=".5" width="113" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-claude" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">Claude</text>
+	</g><g transform="translate(612 0)">
+		<rect x=".5" y=".5" width="104" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-azure" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">Azure</text>
+	</g><g transform="translate(729 0)">
+		<rect x=".5" y=".5" width="121" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-graphql" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">GraphQL</text>
+	</g><g transform="translate(863 0)">
+		<rect x=".5" y=".5" width="95" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-rust" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">Rust</text>
+	</g><g transform="translate(971 0)">
+		<rect x=".5" y=".5" width="78" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-go" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">Go</text>
+	</g><g transform="translate(1062 0)">
+		<rect x=".5" y=".5" width="87" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-cpp" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">C++</text>
+	</g><g transform="translate(1162 0)">
+		<rect x=".5" y=".5" width="78" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-csharp" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">C#</text>
+	</g><g transform="translate(1253 0)">
+		<rect x=".5" y=".5" width="95" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-java" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">Java</text>
+	</g><g transform="translate(1361 0)">
+		<rect x=".5" y=".5" width="113" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-python" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">Python</text>
+	</g><g transform="translate(1487 0)">
+		<rect x=".5" y=".5" width="147" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-typescript" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">TypeScript</text>
+	</g><g transform="translate(1647 0)">
+		<rect x=".5" y=".5" width="147" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-javascript" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">JavaScript</text>
+	</g></g><g transform="translate(3614 0)"><g transform="translate(0 0)">
+		<rect x=".5" y=".5" width="113" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-github" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">GitHub</text>
+	</g><g transform="translate(126 0)">
+		<rect x=".5" y=".5" width="104" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-linux" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">Linux</text>
+	</g><g transform="translate(243 0)">
+		<rect x=".5" y=".5" width="113" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-docker" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">Docker</text>
+	</g><g transform="translate(369 0)">
+		<rect x=".5" y=".5" width="104" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-react" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">React</text>
+	</g><g transform="translate(486 0)">
+		<rect x=".5" y=".5" width="113" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-claude" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">Claude</text>
+	</g><g transform="translate(612 0)">
+		<rect x=".5" y=".5" width="104" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-azure" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">Azure</text>
+	</g><g transform="translate(729 0)">
+		<rect x=".5" y=".5" width="121" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-graphql" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">GraphQL</text>
+	</g><g transform="translate(863 0)">
+		<rect x=".5" y=".5" width="95" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-rust" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">Rust</text>
+	</g><g transform="translate(971 0)">
+		<rect x=".5" y=".5" width="78" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-go" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">Go</text>
+	</g><g transform="translate(1062 0)">
+		<rect x=".5" y=".5" width="87" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-cpp" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">C++</text>
+	</g><g transform="translate(1162 0)">
+		<rect x=".5" y=".5" width="78" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-csharp" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">C#</text>
+	</g><g transform="translate(1253 0)">
+		<rect x=".5" y=".5" width="95" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-java" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">Java</text>
+	</g><g transform="translate(1361 0)">
+		<rect x=".5" y=".5" width="113" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-python" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">Python</text>
+	</g><g transform="translate(1487 0)">
+		<rect x=".5" y=".5" width="147" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-typescript" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">TypeScript</text>
+	</g><g transform="translate(1647 0)">
+		<rect x=".5" y=".5" width="147" height="43" rx="21.5" fill="#ffffff" fill-opacity="0.035" stroke="rgba(255,255,255,0.1)"/>
+		<use href="#i-javascript" x="12" y="12" width="20" height="20"/>
+		<text x="42" y="27.5" class="chip">JavaScript</text>
+	</g></g></g></g></g>
+</svg>

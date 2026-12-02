@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Hey, I'm Niclas. Software Engineer.">
+<defs>
+	<linearGradient id="g" x1="0" x2="1" y1="0" y2="0">
+		<stop offset="0" stop-color="#ff4757"/>
+		<stop offset="1" stop-color="#9b5cff"/>
+	</linearGradient>
+	<linearGradient id="name" gradientUnits="userSpaceOnUse" x1="630" x2="845" y1="0" y2="0">
+		<stop offset="0" stop-color="#ff4757"/>
+		<stop offset="0.5" stop-color="#d14fd8"/>
+		<stop offset="1" stop-color="#9b5cff"/>
+	</linearGradient>
+	<filter id="nameGlow" x="-20%" y="-40%" width="140%" height="180%">
+		<feGaussianBlur stdDeviation="9"/>
+	</filter>
+	<radialGradient id="glowR"><stop offset="0" stop-color="#ff4757" stop-opacity="0.35"/><stop offset="1" stop-color="#ff4757" stop-opacity="0"/></radialGradient>
+	<radialGradient id="glowP"><stop offset="0" stop-color="#9b5cff" stop-opacity="0.35"/><stop offset="1" stop-color="#9b5cff" stop-opacity="0"/></radialGradient>
+	<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1.1" fill="#fff" fill-opacity="0.07"/></pattern>
+	<clipPath id="card"><rect width="1200" height="340" rx="18"/></clipPath>
+</defs>
+<style>
+	.t { font-family: 'Space Grotesk', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; text-anchor: middle; }
+	.title { font-weight: 700; font-size: 68px; letter-spacing: -1.5px; fill: #ececef; }
+	.name { fill: url(#name); }
+	.nameGlow { fill: #9b5cff; opacity: .35; animation: pulse 3.2s ease-in-out infinite alternate; }
+	.role { font-weight: 600; font-size: 22px; fill: #ff4757; }
+	.sub { font-weight: 500; font-size: 18px; fill: #9497a0; }
+	.rise { opacity: 0; animation: rise .9s cubic-bezier(.16,1,.3,1) forwards; }
+	.d1 { animation-delay: .15s } .d2 { animation-delay: .35s } .d3 { animation-delay: .55s }
+	.under { transform-box: fill-box; transform-origin: center; transform: scaleX(0); animation: draw 1.1s cubic-bezier(.16,1,.3,1) .4s forwards; }
+	.drift { animation: drift 14s ease-in-out infinite alternate; }
+	.drift2 { animation: drift 18s ease-in-out infinite alternate-reverse; }
+	@keyframes rise { from { opacity: 0; transform: translateY(18px) } to { opacity: 1; transform: none } }
+	@keyframes draw { to { transform: scaleX(1) } }
+	@keyframes drift { to { transform: translate(60px, 30px) } }
+	@keyframes pulse { from { opacity: .2 } to { opacity: .5 } }
+	@media (prefers-reduced-motion: reduce) {
+		.rise, .under { animation: none; opacity: 1; transform: none }
+		.drift, .drift2, .nameGlow { animation: none }
+	}
+</style>
+<g clip-path="url(#card)">
+	<rect width="1200" height="340" fill="#0b0b0d"/>
+	<rect width="1200" height="340" fill="url(#dots)"/>
+	<g class="drift"><circle cx="160" cy="40" r="300" fill="url(#glowR)"/></g>
+	<g class="drift2"><circle cx="1080" cy="320" r="320" fill="url(#glowP)"/></g>
+</g>
+<rect x=".5" y=".5" width="1199" height="339" rx="17.5" fill="none" stroke="rgba(255,255,255,0.1)"/>
+
+<g class="t">
+	<!-- the name in the red → magenta → purple gradient with a soft, pulsing glow, as on the landing page -->
+	<g class="rise d1">
+		<text class="title nameGlow" x="630" y="148" style="text-anchor:start" filter="url(#nameGlow)">Niclas</text>
+		<text class="title" x="630" y="148" style="text-anchor:end">Hey, I'm&#160;</text>
+		<text class="title" x="630" y="148" style="text-anchor:start"><tspan class="name">Niclas</tspan>.</text>
+	</g>
+	<rect class="under" x="490" y="174" width="220" height="4" rx="2" fill="url(#g)"/>
+	<text class="role rise d2" x="600" y="224">Software Engineer</text>
+	<text class="sub rise d3" x="600" y="258">Cloud &amp; SaaS · Java · C# · TypeScript · Azure</text>
+</g>
+</svg>
